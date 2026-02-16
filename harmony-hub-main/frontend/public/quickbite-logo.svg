@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FF6B35"/>
+      <stop offset="100%" stop-color="#E63946"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Lightning bolt -->
+  <path d="M36 8L20 34h10L26 56l20-30H34L36 8z" fill="white" stroke="white" stroke-width="1" stroke-linejoin="round"/>
+  <!-- Bite mark (two small circles cut out from top-right) -->
+  <circle cx="52" cy="12" r="6" fill="#0f0f0f" opacity="0.15"/>
+  <circle cx="56" cy="22" r="4" fill="#0f0f0f" opacity="0.1"/>
+</svg>
